@@ -1,0 +1,14 @@
+# Binarios
+seq
+omp
+mpi
+hybrid
+*.exe
+*.o
+
+# Archivos de empaquetado
+*.tar.gz
+*.zip
+
+# Archivos de datos de prueba (opcional, pero recomendado según la consigna)
+data.csv
